@@ -1,27 +1,36 @@
-![MasterHead](https://i.pinimg.com/1200x/7e/05/8d/7e058d01d8ee1303f1eeb7d92a7b3c0c.jpg)
-<h1 align="center">Hi 👋, I'm İlkeren Ceylanoğlu</h1>
-<h3 align="center">I am improving myself in the frontend field</h3>
+<h1 align="center">Hi, I'm İlkeren Ceylanoğlu 👋</h1>
+<h3 align="center">Computer Programming Student | Web Development Enthusiast</h3>
 
-- 🔭 I’m currently working on **JavaScript**
-
-- 🌱 I’m currently learning **Website Coding**
-
-- 👨‍💻 All of my projects are available at [https://github.com/ilkeren](https://github.com/ilkeren)
-
-- 📫 How to reach me **ilkerenceylanoglu34@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ilkeren-ceylano%C4%9Flu-74b2382b8/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="i̇lkeren ceylanoğlu" height="30" width="40" /></a>
-<a href="https://instagram.com/ilkerencyl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ilkerencyl" height="30" width="40" /></a>
+<p align="center">
+  I'm a Computer Programming student at Okan University, interested in building clean, responsive and user-friendly web experiences.
+  <br />
+  I'm continuously improving my skills through hands-on projects and learning by building.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ilkeren&show_icons=true&locale=en&layout=compact" alt="ilkeren" /></p>
+### About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ilkeren&show_icons=true&locale=en" alt="ilkeren" /></p>
+- 🎓 Studying Computer Programming at Okan University
+- 💻 Currently focusing on HTML, CSS and JavaScript
+- 🌱 Improving my web development skills through practical projects
+- 📂 Explore my work: [GitHub Repositories](https://github.com/ilkeren?tab=repositories)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ilkeren&" alt="ilkeren" /></p>
+### Technologies & Tools
 
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/ilkeren-ceylano%C4%9Flu-74b2382b8/)
+
+---
+
+<p align="center">
+  <i>Learning, building and improving — one project at a time.</i>
+</p>
