@@ -1,36 +1,52 @@
-<h1 align="center">Hi, I'm İlkeren Ceylanoğlu 👋</h1>
-<h3 align="center">Computer Programming Student | Web Development Enthusiast</h3>
+# Hi, I'm İlkeren Ceylanoğlu 👋
 
-<p align="center">
-  I'm a Computer Programming student at Okan University, interested in building clean, responsive and user-friendly web experiences.
-  <br />
-  I'm continuously improving my skills through hands-on projects and learning by building.
-</p>
+### Computer Programming Student | Junior Frontend Developer
+
+I'm a Computer Programming student at Okan University, passionate about web development and building modern, responsive and user-friendly applications.
+
+I enjoy turning ideas into functional web projects and continuously improving my development skills through hands-on experience.
 
 ---
 
-### About Me
+### 🚀 About Me
 
 - 🎓 Studying Computer Programming at Okan University
-- 💻 Currently focusing on HTML, CSS and JavaScript
-- 🌱 Improving my web development skills through practical projects
-- 📂 Explore my work: [GitHub Repositories](https://github.com/ilkeren?tab=repositories)
+- 💻 Interested in Frontend and Web Development
+- 🌱 Currently improving my JavaScript skills
+- 🔨 Learning by building real-world projects
+- 🎯 Working towards becoming a professional Web Developer
 
-### Technologies & Tools
+### 🛠️ Technologies & Tools
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,git,github,vscode" />
 </p>
 
-### Connect With Me
+### 🌟 Featured Projects
 
-- [LinkedIn](https://www.linkedin.com/in/ilkeren-ceylano%C4%9Flu-74b2382b8/)
+**🎮 Steam Game Picker**
+
+A web application that helps users choose games from their Steam libraries.
+
+- Steam Web API integration
+- Node.js and Express.js backend
+- HTML, CSS and JavaScript frontend
+
+[View Repository](https://github.com/ilkeren/steam-game-picker)
+
+### 📊 GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=ilkeren&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilkeren&layout=compact&theme=tokyonight" height="160" />
+</p>
+
+### 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ilkeren-ceylano%C4%9Flu-74b2382b8/)
 
 ---
 
 <p align="center">
-  <i>Learning, building and improving — one project at a time.</i>
+  <i>Always learning. Always building. Always improving.</i>
 </p>
