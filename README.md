@@ -33,7 +33,7 @@ A web application that helps users choose games from their Steam libraries.
 - Node.js and Express.js backend
 - HTML, CSS and JavaScript frontend
 
-[View Repository](https://github.com/ilkeren/steam-game-picker)
+[View Repository](https://github.com/ilkeren?tab=repositories)
 
 ### 📊 GitHub Statistics
 
