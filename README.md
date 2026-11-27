@@ -25,6 +25,7 @@ I enjoy turning ideas into functional web projects and continuously improving my
 ### 🌟 Featured Projects
 
 **🎮 Steam Game Picker**
+**📜 TimeAtlas**
 
 A web application that helps users choose games from their Steam libraries.
 
